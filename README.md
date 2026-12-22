@@ -1,3 +1,12 @@
+# ⚠️ Archived Repository
+
+This repository has been archived and is no longer actively maintained.
+
+This project is now part of another repository. All future development,
+updates, and bug fixes will take place in the new repository.
+
+Please visit the [new repository.](https://github.com/tanukiraccoon/thai2lu)
+
 # Thai IPA Transcriber
 
 Thai IPA Transcriber is a Python script that allows you to convert Thai IPA (International Phonetic Alphabet) transcriptions of single syllables to their corresponding Thai spelling letters. It provides a convenient way to map Thai IPA symbols to their respective characters based on the phonetic rules and conventions of the Thai language.
